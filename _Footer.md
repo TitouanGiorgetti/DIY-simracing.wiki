@@ -3,7 +3,7 @@ For the control of components we use an HID arduino (leonardo or micro)
 # Code
 There the unfinished code :
 
-`#include <Encoder.h>
+#include <Encoder.h>
 #include <Joystick.h>
 
 // **Broches pour les boutons**
@@ -98,7 +98,7 @@ void loop() {
   // Joystick.setRzAxis(pedal3); // Et encore une autre pédale
 
   delay(10); // Petit délai pour éviter une surcharge
-}`
+}
 
 For the program I use the library "Encoder" by Paul Stoffregen in the IDE and "Joystick" by Matthew Heironimus : https://github.com/MHeironimus/ArduinoJoystickLibrary
 
