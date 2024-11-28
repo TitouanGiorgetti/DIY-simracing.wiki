@@ -1,9 +1,17 @@
 # Arduino
-For the control of components we use an HID arduino (leonardo or micro)
-# Code
-The unfinished code is on files "code sim"
+For the control of components I use an HID arduino (leonardo or micro).
 
+Pour controler les composant j'utilise une arduino HID (leonardo ou micro).
+
+# Code
+The unfinished code is on file "code sim"
 For the program I use the library "Encoder" by Paul Stoffregen in the IDE and "Joystick" by Matthew Heironimus : https://github.com/MHeironimus/ArduinoJoystickLibrary
 
+Le code inachevé se trouve dans le fichier « code sim »
+Pour le programme, j'utilise la bibliothèque « Encoder » de Paul Stoffregen dans l'IDE et « Joystick » de Matthew Heironimus : https://github.com/MHeironimus/ArduinoJoystickLibrary
+
 Thank for read my first part
-If you have any problems or questions, contact me on instagram "titouantinkers".
+If you have any problems or questions, contact me on instagram "titouantinkers" or join the discord.
+
+Merci d'avoir lu ma première partie
+Si vous avez des problèmes ou des questions, contactez-moi sur instagram « titouantinkers » ou rejoignez le discord.
