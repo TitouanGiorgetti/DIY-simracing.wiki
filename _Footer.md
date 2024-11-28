@@ -4,10 +4,10 @@ For the control of components I use an HID arduino (leonardo or micro).
 Pour controler les composant j'utilise une arduino HID (leonardo ou micro).
 
 # Code
-The unfinished code is on file "code sim"
+The unfinished code is on file "code sim".
 For the program I use the library "Encoder" by Paul Stoffregen in the IDE and "Joystick" by Matthew Heironimus : https://github.com/MHeironimus/ArduinoJoystickLibrary
 
-Le code inachevé se trouve dans le fichier « code sim »
+Le code inachevé se trouve dans le fichier « code sim ».
 Pour le programme, j'utilise la bibliothèque « Encoder » de Paul Stoffregen dans l'IDE et « Joystick » de Matthew Heironimus : https://github.com/MHeironimus/ArduinoJoystickLibrary
 
 Thank for read my first part
