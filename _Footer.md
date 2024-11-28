@@ -1,4 +1,4 @@
-#Software and harware
+# Software and harware
 ## Arduino
 For the control of components I use an HID arduino (leonardo or micro).
 
