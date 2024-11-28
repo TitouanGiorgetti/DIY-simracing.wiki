@@ -1,9 +1,10 @@
-# Arduino
+#Software and harware
+## Arduino
 For the control of components I use an HID arduino (leonardo or micro).
 
 Pour controler les composant j'utilise une arduino HID (leonardo ou micro).
 
-# Code
+## Code
 The unfinished code is on file "code sim".
 For the program I use the library "Encoder" by Paul Stoffregen in the IDE and "Joystick" by Matthew Heironimus : https://github.com/MHeironimus/ArduinoJoystickLibrary
 
