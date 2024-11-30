@@ -11,8 +11,8 @@ For the program I use the library "Encoder" by Paul Stoffregen in the IDE and "J
 Le code inachevé se trouve dans le fichier « code sim ».
 Pour le programme, j'utilise la bibliothèque « Encoder » de Paul Stoffregen dans l'IDE et « Joystick » de Matthew Heironimus : https://github.com/MHeironimus/ArduinoJoystickLibrary
 
-Thank for read my first part
+Thank for read this first part
 If you have any problems or questions, contact me on instagram "titouantinkers" or join the discord.
 
-Merci d'avoir lu ma première partie
+Merci d'avoir lu cette première partie
 Si vous avez des problèmes ou des questions, contactez-moi sur instagram « titouantinkers » ou rejoignez le discord.
