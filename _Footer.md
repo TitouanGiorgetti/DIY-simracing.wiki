@@ -1,5 +1,7 @@
 # Introduction
-This project has for goal to recreate a diy simracing set, this project is not finished, the wheel simulates a joystick.
+This project has for goal to recreate a DIY simracing set, this project is not finished.
+
+Ce projet a pour but de recréer un simulateur de course DIY, ce projet n'est pas fini.
 
 ##  Controler
 
@@ -17,6 +19,10 @@ Le code inachevé se trouve dans le fichier « simulateur code ».
 Pour le programme, j'utilise la bibliothèque « Encoder » de Paul Stoffregen dans l'IDE et « Joystick » de Matthew Heironimus : https://github.com/MHeironimus/ArduinoJoystickLibrary
 
 ## Wheel 
+I craft the steering wheel with a laser-cut wood and some 3d printing 
+<img width="1135" height="595" alt="image" src="https://github.com/user-attachments/assets/5af3a837-92af-45a3-ac6f-ff32857f63ca" />
+
+The wheel simulates a joystick.
 
 
 
