@@ -1,5 +1,7 @@
 # Software and harware
-## Arduino
+##Introduction
+
+### Arduino
 For the control of components I use an HID arduino (leonardo or micro).
 
 Pour controler les composant j'utilise une arduino HID (leonardo ou micro).
