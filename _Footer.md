@@ -27,7 +27,7 @@ The wheel simulates a joystick.
 
 
 ## Crank
-<img width="1246" height="788" alt="image" src="https://github.com/user-attachments/assets/99b823e7-0029-4de9-873e-cf9c801f8715" />
+<img width="975" height="560" alt="image" src="https://github.com/user-attachments/assets/ab2bd997-878d-4045-97b9-197123b82c7c" />
 
 
 Thank for read this first part
